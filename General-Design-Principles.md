@@ -5,3 +5,4 @@
 * Built-in extensibility
 * Avoid features that apply only to certain types of publications
 * Enable profiling for certain types of publications
+* reduce burden on content authors as much as possible
