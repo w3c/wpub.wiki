@@ -1,0 +1,1 @@
+* Rely on external vocabularies as much as possible
