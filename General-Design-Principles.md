@@ -7,5 +7,5 @@
 * Avoid features that apply only to certain types of publications
 * Enable profiling for certain types of publications
 * Reduce burden on content authors as much as possible
-* Accessibility
-* Internationalization
+* Accessibility is non-negotiable
+* Internationalization is non-negotiable
