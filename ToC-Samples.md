@@ -11,7 +11,7 @@ Most ToCs follow the reading order of the book. This page collects samples of st
 
 ### Incomplete
 
-* not all content is accessible from the TOC (eg. "about the author", "colorphon")
+* not all content is accessible from the TOC (eg. "about the author", "colophon")
 
 ## Non-Standard ToCs
 
