@@ -9,6 +9,10 @@ Most ToCs follow the reading order of the book. This page collects samples of st
 * cookbooks...(online examples?)
 * travel guides...(online examples?)
 
+### Incomplete
+
+* not all content is accessible from the TOC (eg. "about the author", "colorphon")
+
 ## Non-Standard ToCs
 
 * Two paths through the book (from https://github.com/w3c/wpub/pull/46#issuecomment-324719340)
