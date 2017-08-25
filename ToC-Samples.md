@@ -21,5 +21,6 @@ Most ToCs follow the reading order of the book. This page collects samples of st
 * Many paths through the book (e.g., Choose Your Own Adventure)
   * Choose Your Own Adventure (CYOA) - http://samizdat.cc/cyoa/
   * [gamebooks](https://en.wikipedia.org/wiki/Gamebook) - https://gamebooks.org/
+    * Web Page category: https://gamebooks.org/Category/52
   * HTML-based game-like example: http://ncase.me/trust/
     * [CC0 licensed](https://github.com/ncase/trust/blob/gh-pages/LICENSE) code: https://github.com/ncase/trust/
