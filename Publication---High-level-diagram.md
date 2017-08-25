@@ -1,8 +1,8 @@
 This is a proposal for a high level diagram representing a Publication. 
 
-![Publication - illustration](https://www.edrlab.org/public/img/W3C%20Publication%20diagram%20v1.png)
-
 Source [here](https://www.edrlab.org/public/img/W3C%20Publication%20diagram%20v1.png)
+
+![Publication - illustration](https://www.edrlab.org/public/img/W3C%20Publication%20diagram%20v1.png)
 
 It illustrates that a Publication contains:
 - metadata
