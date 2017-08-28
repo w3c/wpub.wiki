@@ -9,6 +9,7 @@ Most ToCs follow the reading order of the book. This page collects samples of st
 * cookbooks...(online examples?)
 * travel guides...(online examples?)
 * wiki-like
+* Education: Reader, Handbook, or Rhetoric
 
 ### Incomplete
 
