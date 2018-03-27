@@ -6,6 +6,8 @@ This wiki is specific to the development of a specification on [Web Publications
 
 ### Web Application Manifest Task Force (WAM TF)
 * Chairs: [Romain Deltour](https://github.com/rdeltour) & [Benjamin Young](https://github.com/bigbluehat)
+* [Project (issue organizing)](https://github.com/w3c/wpub/projects/3)
+  * Please add any new WAM related issues to the "Unknown" column. The TF will process them there during calls.
 * Next Call
   * unscheduled _(2018-03-28 call has been cancelled)_
 * Minutes
