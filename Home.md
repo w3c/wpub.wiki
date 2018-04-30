@@ -17,17 +17,14 @@ This wiki is specific to the development of a specification on [Web Publications
 * Chairs: [Mateus Teixeira](https://github.com/mteixeira-wwn) & [Jasmine Mulliken](https://github.com/jmulliken)
 * Affordances list in [github](https://github.com/w3c/wpub/labels/topic%3Aaffordances)
 * Minutes:
- * 3/16/18: https://www.w3.org/publishing/groups/publ-wg/Meetings/Minutes/2018/2018-03-16-atf-minutes
- * 4/26/18: https://www.w3.org/2018/04/26-pwgatf-minutes.html
+  * 3/16/18: https://www.w3.org/publishing/groups/publ-wg/Meetings/Minutes/2018/2018-03-16-atf-minutes
+  * 4/26/18: https://www.w3.org/2018/04/26-pwgatf-minutes.html
 * Template for applying draft language for spec (Use this structure to draft spec for each issue/affordance and post within the issue thread):
 1. Short description of what the features means. This should be precise and, as much as possible, exhaustive, provide information for example "UA must do xxx if support this feature".
-
 If this affordance is a MUST, i.e., we require a conforming user agent to implement it, then this description is normative, otherwise it is informative.
 
 2. Dependency. If the affordance depends on the manifest/infoset then those items should be clearly defined in the manifest/infoset. If there is a dependence on other WG-s output, provide reference.
-
 If this affordance is a MUST, i.e., we require a conforming user agent to implement it, then these manifest/infoset items are labeled as REQUIRED, otherwise they may be optional.
-
 If this affordance is a MUST, i.e., we require a conforming user agent to implement it, then the external reference must be normative, otherwise it is informative.
 
 3. Reference to the use case(s) in the Use Case document. (Informative)
