@@ -14,12 +14,12 @@ This wiki is specific to the development of a specification on [Web Publications
   * [2018-03-16](https://www.w3.org/publishing/groups/publ-wg/Meetings/Minutes/2018/2018-03-16-pwg-manifest)
 
 ### Affordances Task Force (ATF)
-*Chairs: [Mateus Teixeira](https://github.com/mteixeira-wwn) & [Jasmine Mulliken](https://github.com/jmulliken)
-*Affordances list in [github](https://github.com/w3c/wpub/labels/topic%3Aaffordances)
-*Minutes:
- *3/16/18: https://www.w3.org/publishing/groups/publ-wg/Meetings/Minutes/2018/2018-03-16-atf-minutes
- *4/26/18: https://www.w3.org/2018/04/26-pwgatf-minutes.html
-*Template for applying draft language for spec (Use this structure to draft spec for each issue/affordance and post within the issue thread):
+* Chairs: [Mateus Teixeira](https://github.com/mteixeira-wwn) & [Jasmine Mulliken](https://github.com/jmulliken)
+* Affordances list in [github](https://github.com/w3c/wpub/labels/topic%3Aaffordances)
+* Minutes:
+ * 3/16/18: https://www.w3.org/publishing/groups/publ-wg/Meetings/Minutes/2018/2018-03-16-atf-minutes
+ * 4/26/18: https://www.w3.org/2018/04/26-pwgatf-minutes.html
+* Template for applying draft language for spec (Use this structure to draft spec for each issue/affordance and post within the issue thread):
 1. Short description of what the features means. This should be precise and, as much as possible, exhaustive, provide information for example "UA must do xxx if support this feature".
 
 If this affordance is a MUST, i.e., we require a conforming user agent to implement it, then this description is normative, otherwise it is informative.
