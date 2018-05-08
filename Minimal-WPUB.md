@@ -1,4 +1,4 @@
-As fodder for discussion, here's the code for a minimal WPUB. Serialization details TK. 
+As fodder for discussion, here's the code for a minimal WPUB. We haven't said anything about serialization other than it will be JSON, so that's just a guess. Note the HTML file is valid except for `rel=publication`. 
 
 ### Folder structure:
 ```
@@ -14,7 +14,7 @@ minimal
 <html>
   <head>
     <title>.</title>
-    <link href="manifest.json" rel="publication"/>
+    <link href=manifest.json rel=publication>
   </head>
   <body>
     <p>Call me Ishmael.
