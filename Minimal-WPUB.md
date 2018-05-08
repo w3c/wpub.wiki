@@ -31,7 +31,7 @@ minimal
   ],
   "reading-progression": "ltr",
   "resources": [
-    "index.html"
+    "index.html", "manifest.json"
   ]
 }
 
