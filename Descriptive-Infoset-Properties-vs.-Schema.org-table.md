@@ -21,3 +21,5 @@ Note that there are also a number of features in schema.org that is not part of 
 - a number of terms are defined in schema.org that, though not mentioned in the infoset, may become useful in practice: [copyrightHolder](http://schema.org/copyrightHolder), [genre](http://schema.org/genre), [keywords](http://schema.org/keywords),… (see in, e.g., [Book](http://schema.org/Book))
 
 There is also a mechanism to define an [“extension”](http://schema.org/docs/extension.html) to schema.org, if we feel there is a need for further terms.
+
+See also [Ben’s encoding of Moby Dick](https://github.com/w3c/wpub/blob/master/experiments/html-schema-org-json-ld/index.html) that uses essentially the same terms…
