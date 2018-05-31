@@ -1,3 +1,28 @@
+Updated as of the 2018-05-31 infoset/manifest conversations...
+
+```html
+<html>
+<head>
+<script type="application/ld+json">
+{
+  "@context": "...undefined...atm...",
+  "name": "Minimal-ish Web Publication with Reading Order",
+  "spine": [
+    {"href": "a.html", "type": "text/html", "why": "cover"},
+    "b.html",
+    "c.html"
+  ]
+}
+</script>
+<body></body>
+</html>
+```
+
+
+
+***
+Earlier work by @dauwhe
+
 As fodder for discussion, here's the code for a minimal WPUB. We haven't said anything about serialization other than it will be JSON, so that's just a guess. Note the HTML file is valid except for `rel=publication`. 
 
 ### Folder structure:
