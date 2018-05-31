@@ -1,8 +1,10 @@
 Updated as of the 2018-05-31 infoset/manifest conversations...
 
 ```html
+<!DOCTYPE html>
 <html>
 <head>
+<title>Entry Page title element MUST not be empty because HTML</title>
 <script type="application/ld+json">
 {
   "@context": "...undefined...atm...",
@@ -14,7 +16,6 @@ Updated as of the 2018-05-31 infoset/manifest conversations...
   ]
 }
 </script>
-<body></body>
 </html>
 ```
 
