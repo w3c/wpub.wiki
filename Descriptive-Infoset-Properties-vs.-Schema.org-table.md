@@ -2,7 +2,7 @@ I have made a first pass at trying to map the [list of descriptive properties](h
 
 | **WPM term** | **Schema.org term** | **Notes** | **WG discussion results**
 | -------- | --------------- | ----- | ---- |
-| [Accessibility](https://w3c.github.io/wpub/#wp-a11y) | [accessibilityAPI](http://schema.org/accessibilityAPI) & co. | The family of terms have already been defined, just use it... | O.k., but some terms could not be included, take up discussion with DanBri
+| [Accessibility](https://w3c.github.io/wpub/#wp-a11y) | [accessibilityAPI](http://schema.org/accessibilityAPI) & co. | The family of terms have already been defined, just use it... | O.k., but some important terms could not be included, take up discussion with DanBri
 | [Address](https://w3c.github.io/wpub/#wp-address) | [url](http://schema.org/url) | | O.k.
 | [Canonical Identifier](https://w3c.github.io/wpub/#wp-canonical-identifier) | \@id (from JSON-LD), or [identifier](http://schema.org/identifier) | It must be checked whether the values of identifiers work for WP in general, and whether we need to propose additional ones. Note that there is a separate [isbn](http://schema.org/isbn) property, but no separate, e.g., doi. | Use \@id, and authors can use, optionally, the schema.org "identifier" property
 | [Cover](https://w3c.github.io/wpub/#wp-cover) |  | _**Haven't found anything for cover**_. [image](https://schema.org/image) is the closest, but its use is more vague. | Not yet decided; proposal to move it into structural property as a cover; authors may *also* use the "image" property
