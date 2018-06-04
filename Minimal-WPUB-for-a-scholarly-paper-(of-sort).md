@@ -28,7 +28,13 @@ The `resources` property is _not_ a `schema.org` term, it is what we could use f
     ...
     <script id="wpm" type="application/ld+json">
     {
-        "@context"              : "https://schema.org",
+        "@context"              : [
+            "https://schema.org",
+            {
+                 "publ-resources" : null,
+                 "publ-toc"       : null
+            }
+        ],
         "@id"                   : "http://www.w3.org/TR/tabular-data-model/",
         "url"                   : "http://www.w3.org/TR/2015/REC-tabular-data-model-20151217/",
         "editor"                : ["Jeni Tennison", "Gregg Kellogg"],
@@ -80,7 +86,9 @@ The `resources` property is _not_ a `schema.org` term, it is what we could use f
         "@context"              : [
             "https://schema.org",
             {
-                "@language" : "en-US"
+                 "publ-resources" : null,
+                 "publ-toc"       : null
+                 "@language"      : "en-US"
             }
         ],
         "@id"                   : "http://www.w3.org/TR/tabular-data-model/",
