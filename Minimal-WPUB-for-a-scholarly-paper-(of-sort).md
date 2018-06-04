@@ -87,7 +87,7 @@ The `resources` property is _not_ a `schema.org` term, it is what we could use f
             "https://schema.org",
             {
                  "publ-resources" : null,
-                 "publ-toc"       : null
+                 "publ-toc"       : null,
                  "@language"      : "en-US"
             }
         ],
