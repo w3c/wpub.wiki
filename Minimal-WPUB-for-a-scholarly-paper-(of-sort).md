@@ -37,8 +37,20 @@ The `resources` property is _not_ a `schema.org` term, it is what we could use f
         ],
         "@id"                   : "http://www.w3.org/TR/tabular-data-model/",
         "url"                   : "http://www.w3.org/TR/2015/REC-tabular-data-model-20151217/",
-        "editor"                : ["Jeni Tennison", "Gregg Kellogg"],
-        "creator"               : ["Jeni Tennison", "Gregg Kellogg", "Ivan Herman"],
+        "creator"                : [
+            {
+                "@type"         : "Person",
+                "name"          : "Jeni Tennison",
+            },
+            {
+                "@type"         : "Person",
+                "name"          : "Gregg Kellogg",
+            },
+            {
+                "@type"         : "Person",
+                "name"          : "Ivan Herman",
+            }
+        ],
         "datePublished"         : "2015-12-17",
         "publ-resources"        : [
             "datatypes.html",
