@@ -43,7 +43,7 @@ The `resources` property is _not_ a `schema.org` term, it is what we could use f
             "test-utf8-bom.csv",
             "test-utf16.csv",
             "test-utf16-bom.csv",
-            "test.xls",
+            "test.xls"
         ],
         "toc" : "#toc"
     }
