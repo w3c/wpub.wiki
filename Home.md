@@ -4,15 +4,6 @@ This wiki is specific to the development of a specification on [Web Publications
   
 ## Task Forces
 
-### Web Application Manifest Task Force (WAM TF)
-* Chairs: [Romain Deltour](https://github.com/rdeltour) & [Benjamin Young](https://github.com/bigbluehat)
-* [Project (issue organizing)](https://github.com/w3c/wpub/projects/3)
-  * Please add any new WAM related issues to the "Unknown" column. The TF will process them there during calls.
-* Next Call
-  * unscheduled _(2018-03-28 call has been cancelled)_
-* Minutes
-  * [2018-03-16](https://www.w3.org/publishing/groups/publ-wg/Meetings/Minutes/2018/2018-03-16-pwg-manifest)
-
 ### Affordances Task Force (ATF)
 * Chairs: [Mateus Teixeira](https://github.com/mteixeira-wwn) & [Jasmine Mulliken](https://github.com/jmulliken)
 * Affordances list in [github](https://github.com/w3c/wpub/labels/topic%3Aaffordances)
