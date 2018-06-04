@@ -34,7 +34,7 @@ The `resources` property is _not_ a `schema.org` term, it is what we could use f
         "editor"                : ["Jeni Tennison", "Gregg Kellogg"],
         "creator"               : ["Jeni Tennison", "Gregg Kellogg", "Ivan Herman"],
         "datePublished"         : "2015-12-17",
-        "resources"             : [
+        "publ-resources"        : [
             "datatypes.html",
             "datatypes.svg",
             "datatypes.png",
@@ -45,7 +45,7 @@ The `resources` property is _not_ a `schema.org` term, it is what we could use f
             "test-utf16-bom.csv",
             "test.xls"
         ],
-        "toc" : "#toc"
+        "publ-toc" : "#toc"
     }
     </script>
 </head>
@@ -146,7 +146,7 @@ The `resources` property is _not_ a `schema.org` term, it is what we could use f
         ],
         "datePublished"         : "2015-12-17",
         "dateModified"          : "2015-12-17",
-        "resources"             : [
+        "publ-resources"        : [
             "datatypes.html",
             "datatypes.svg",
             "datatypes.png",
@@ -186,7 +186,7 @@ The `resources` property is _not_ a `schema.org` term, it is what we could use f
                 "fileFormat"    : "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
             }
         ],
-        "toc" : "#toc"
+        "publ-toc" : "#toc"
     }
     </script>
 </head>
