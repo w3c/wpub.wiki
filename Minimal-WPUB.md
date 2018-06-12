@@ -1,4 +1,5 @@
-Updated as of the 2018-05-31 infoset/manifest conversations...
+* Updated to reflect 2018-06-11 term agreements for `readingOrder` and `resources`
+* Updated as of the 2018-05-31 infoset/manifest conversations...
 
 ```html
 <!DOCTYPE html>
@@ -9,11 +10,12 @@ Updated as of the 2018-05-31 infoset/manifest conversations...
 {
   "@context": "...undefined...atm...",
   "name": "Minimal-ish Web Publication with Reading Order",
-  "spine": [
-    {"href": "a.html", "type": "text/html", "why": "cover"},
+  "readingOrder": [
+    {"href": "a.html", "type": "text/html"},
     "b.html",
     "c.html"
-  ]
+  ],
+  "resources": ["font.woff"]
 }
 </script>
 </html>
