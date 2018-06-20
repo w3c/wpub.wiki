@@ -1,5 +1,6 @@
 
 - Values of properties like "author", "editor", etc, should be order sensitive (much like the recipe discussion at schema.org). There should be a `"@container":"@list"` in the overall schema.org context file. Alternatively, is it acceptable to add these statements to a publication specific context file?
+- What is the mechanism to extend the list of `CreativeWorks`
 - There should be a way to set the overall language of the JSON-LD data, ie, for all textual information in the manifest. What this means is that the following JSON-LD idiom should be processed
 ```
 "@context": [
