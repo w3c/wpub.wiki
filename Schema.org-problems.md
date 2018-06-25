@@ -19,3 +19,4 @@
 ```
 - As a bonus, it would be great if the language indexing mechanism was also acceptable...
 - The domain of `fileFormat` (or `encodingFormat`) should also include `LinkRole` (see also https://github.com/schemaorg/schemaorg/issues/1959)
+- See https://idpf.github.io/epub-vocabs/package/a11y/
