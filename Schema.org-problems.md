@@ -53,15 +53,19 @@ for the second. However, the current [Google structured testing tool](https://se
 The A11y + publication community has a conformance and certification terms that are used in EPUB Conformance and Discovery specification http://www.w3.org/Submission/2017/SUBM-epub-a11y-20170125/. 
  #### Conformance metadata
 dcterms:conformsTo
+
 Its objective is to indicate that an EPUB Publication conforms to the accessibility requirements of this specification. It is a must for accessible publication.
 It can have the following values:
 http://www.idpf.org/epub/a11y/accessibility-20170105.html#wcag-a
+
 The EPUB Publication meets all accessibility requirements and achieves [WCAG 2.0] Level A conformance.
 
 http://www.idpf.org/epub/a11y/accessibility-20170105.html#wcag-aa
+
 The EPUB Publication meets all accessibility requirements and achieves [WCAG 2.0] Level AA conformance.
 
 http://www.idpf.org/epub/a11y/accessibility-20170105.html#wcag-aaa
+
 The EPUB Publication meets all accessibility requirements and achieves [WCAG 2.0] Level AAA conformance.
 
 for example:
@@ -76,6 +80,7 @@ There are three terms
 - certifiedBy
 - certifierCredential
 - certifierReport 
+
 see https://idpf.github.io/epub-vocabs/package/a11y/
 How can we get these into the mix?
 
