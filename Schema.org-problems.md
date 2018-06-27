@@ -56,6 +56,7 @@ dcterms:conformsTo
 
 Its objective is to indicate that an EPUB Publication conforms to the accessibility requirements of this specification. It is a must for accessible publication.
 It can have the following values:
+
 http://www.idpf.org/epub/a11y/accessibility-20170105.html#wcag-a
 
 The EPUB Publication meets all accessibility requirements and achieves [WCAG 2.0] Level A conformance.
@@ -82,6 +83,7 @@ There are three terms
 - certifierReport 
 
 see https://idpf.github.io/epub-vocabs/package/a11y/
+
 How can we get these into the mix?
 
 ## Lower priority issues
