@@ -76,7 +76,7 @@ for example:
 </metadata>
 ```
 
- #### Conformance metadata:
+ #### Certification metadata:
 There are three terms
 - certifiedBy
 - certifierCredential
