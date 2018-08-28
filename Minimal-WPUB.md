@@ -1,19 +1,26 @@
 * Updated to reflect 2018-06-11 term agreements for `readingOrder` and `resources`
 * Updated as of the 2018-05-31 infoset/manifest conversations...
+* Updated to reflect 2018-08-28 WPUB draft
 
 ```html
 <!DOCTYPE html>
 <html>
 <head>
 <title>Entry Page title element MUST not be empty because HTML</title>
-<script type="application/ld+json">
+<link rel="publication" href="#wpub-manifest">
+<script type="application/ld+json" id="wpub-manifest">
 {
-  "@context": "...undefined...atm...",
+  "@context": ["https://schema.org", "https://www.w3.org/ns/wp-context"],
+  "@type": "CreativeWork",
+  "@id": "http://example.com/minimal/",
   "name": "Minimal-ish Web Publication with Reading Order",
   "readingOrder": [
-    {"href": "a.html", "type": "text/html"},
-    "b.html",
-    "c.html"
+    "a.html",
+    {
+      "@type": "PublicationLink",
+      "url": "b.csv",
+      "encodingFormat": "text/csv"
+    }
   ],
   "resources": ["font.woff"]
 }
