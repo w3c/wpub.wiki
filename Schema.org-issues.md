@@ -116,3 +116,11 @@ Would it be possible to consider something like that in schema.org?
 ### `LinkRole`
 
 At the moment, we use a separate type ([`PublicationLink`](https://w3c.github.io/wpub/#publication-link-def)) to collect information that is necessary for external link. It would be nicer to align with schema.org on that, and the (pending) [`LinkRole`](https://pending.schema.org/LinkRole) type could make it. _Except_ that the mime type cannot be expressed: the current domain of `fileFormat` (or, better, `encodingFormat`) does not include `LinkRole`. What does it take to get this done (an issue has been raised: https://github.com/schemaorg/schemaorg/issues/1959)
+
+### `duration` values
+
+At present, this is restricted to ISO 8601 values, whereas the HTML duration values include the possibilities to use more 'liberal' values like '2h 40m'. Is there a way of extending the possible values of schema.org?
+
+### What is the mechanism this community should follow for new publication types?
+
+The current type hierarchy is very rich, but the publishing community may need some more categories, e.g., a category for a book consisting of videos (collection of videos), a proceedings (a collection of articles), etc. None of these have been discussed in details, but the question is to understand the procedure to add new types.
