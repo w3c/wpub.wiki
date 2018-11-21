@@ -9,3 +9,4 @@
 * Reduce burden on content authors as much as possible
 * Accessibility is non-negotiable
 * Internationalization is non-negotiable
+* [Principle of least power](https://www.w3.org/2001/tag/doc/leastPower-2006-01-23.html)
