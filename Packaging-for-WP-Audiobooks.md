@@ -6,5 +6,5 @@ A packaging standard is required for Audiobooks, and WP as a whole. The best opt
 | Spec status | mature, IDPF rec, CG draft | unspecified | mature | ? | mature | wildly experimental |
 | Compression | Zip | Zip | Zip | ? | n/a? | CBOR |
 | Where to start? | `/META-INF/container.xml` points to `package.opf` | index.html? other well-known filename? | no convention | --- | n/a | WAM manifest with `start_url`? |
-| What system(s) supports it? | EPUB Reading Systems | ? | everything | ? | iTunes, various audio/media players | Chrome behind flags |
+| What system(s) supports it? | EPUB Reading Systems | ? | everything but browsers | ? | iTunes, various audio/media players | Chrome behind flags |
 | Additional features | digital signatures, encryption, multiple renditions | ? | ? | ? | bookmarkable | provides signed web origin |
