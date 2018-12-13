@@ -9,3 +9,4 @@ A packaging standard is required for Audiobooks, and WP as a whole. The best opt
 | What system(s) supports it? | EPUB Reading Systems | ? | everything but browsers | ? | iTunes, various audio/media players | Chrome behind flags |
 | Additional features | digital signatures, encryption, multiple renditions | ? | ? | ? | bookmarkable | provides signed web origin |
 | Pros | widely used in EPUB, well understood | can be designed to our requirements? | ubiquitous, simple | ? | you can make and listen to audio books today | compatible with web security model |
+| Cons | more complex than needed | doesn't yet exist | ubiquitous, simple | ? | hard to figure out capabilities | not ready, lots of complexity |
