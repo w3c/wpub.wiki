@@ -8,3 +8,4 @@ A packaging standard is required for Audiobooks, and WP as a whole. The best opt
 | Where to start? | `/META-INF/container.xml` points to `package.opf` | `index.html`? other well-known filename? | no convention | --- | n/a | WAM manifest with `start_url`? |
 | What system(s) supports it? | EPUB Reading Systems | ? | everything but browsers | ? | iTunes, various audio/media players | Chrome behind flags |
 | Additional features | digital signatures, encryption, multiple renditions | ? | ? | ? | bookmarkable | provides signed web origin |
+| Pros | widely used in EPUB, well understood | can be designed to our requirements? | ubiquitous, simple | ? | you can make and listen to audio books today | compatible with web security model |
