@@ -14,5 +14,8 @@ A packaging standard is required for Audiobooks, and WP as a whole. The best opt
 ## Requirements and Success Criteria
 Packaging for WP and Audiobooks should fit into the following requirements:
 * Simple - the option we choose should be straightforward and understandable to the industry
+* Distributable
+* Streamable
 
-
+## Key Questions for Consideration
+* What should be encoded vs. contained? 
