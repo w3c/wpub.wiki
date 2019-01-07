@@ -4,7 +4,7 @@ A packaging standard is required for Audiobooks, and WP as a whole. The best opt
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Specification link | [Link](https://w3c.github.io/publ-epub-revision/epub32/spec/epub-ocf.html) | [OCF Lite] | [Link](https://pkware.cachefly.net/webdocs/casestudies/APPNOTE.TXT) | [Link](https://en.wikipedia.org/wiki/Open_Packaging_Conventions) | [Link](https://mpeg.chiariglione.org/standards) | [Link](https://github.com/WICG/webpackage) | [dsinger preso](tk) |
 | Spec status | mature, IDPF rec, CG draft | doesn't exist | mature | mature, ISO/IEC | mature | wildly experimental | unknown |
-| Compression | Zip | Zip | Zip | Zip | n/a? | CBOR | n/a? |
+| Format | Zip | Zip | Zip | Zip | n/a? | CBOR | n/a? |
 | Where to start? | `/META-INF/container.xml` points to `package.opf` | `index.html`? other well-known filename? | no convention | --- | n/a | WAM manifest with `start_url`? | ? |
 | What system(s) supports it? | EPUB Reading Systems | ? | everything but browsers | ? | iTunes, various audio/media players | Chrome behind flags | ? |
 | Additional features | digital signatures, encryption, multiple renditions | ? | ? | ? | bookmarkable | provides signed web origin | ? |
